@@ -1,2 +1,4 @@
 Welcome to the whatever wiki!
 wer
+
+{'LG 24MP48HQ-P 24 Inch LED Monitor': 2500, 'Western Digital WD60EZRZ Blue 6TB SATA 6.0Gb/s': 3950, 'Intel Core I7-8700 6-Core 3.2GHz LGA 1151': 6250, 'Corsair Vengeance 16GB (2 X 8GB) DDR4 3000MHz': 3250, 'ASUS ROG Strix GeForce GTX 1060 Gaming OC 6GB': 7800, 'Cooler Master MasterBox Lite 5 Mid Tower Desktop Case': 1000, 'Gigabyte GA-B250M': 2150}
